@@ -6,6 +6,5 @@ class Solution:
             if prices[i]<minprice:
                 minprice=prices[i]
             else:
-                if (prices[i]-minprice>maxprofit):
-                    maxprofit=prices[i]-minprice
+                maxprofit = max(maxprofit, prices[i] - minprice)
         return maxprofit
